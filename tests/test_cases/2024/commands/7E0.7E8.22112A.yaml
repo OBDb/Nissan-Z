@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22112A
+test_cases:
+- expected_values:
+    Z_MANIFOLD_P_SENS_V: 1.96
+  response: 7E80462112A62
