@@ -3,3 +3,33 @@ test_cases:
 - expected_values:
     Z_TP_RR_743: null
   response: '76304620E2700'
+- expected_values:
+    Z_TP_RR_743: 27.5
+  response: 76304620E276E
+- expected_values:
+    Z_TP_RR_743: 27.75
+  response: 76304620E276F
+- expected_values:
+    Z_TP_RR_743: 28
+  response: '76304620E2770'
+- expected_values:
+    Z_TP_RR_743: 28.25
+  response: '76304620E2771'
+- expected_values:
+    Z_TP_RR_743: 28.5
+  response: '76304620E2772'
+- expected_values:
+    Z_TP_RR_743: 28.75
+  response: '76304620E2773'
+- expected_values:
+    Z_TP_RR_743: 29
+  response: '76304620E2774'
+- expected_values:
+    Z_TP_RR_743: 29.25
+  response: '76304620E2775'
+- expected_values:
+    Z_TP_RR_743: 29.5
+  response: '76304620E2776'
+- expected_values:
+    Z_TP_RR_743: 29.75
+  response: '76304620E2777'
