@@ -4,6 +4,21 @@ test_cases:
     Z_TP_FL_743: null
   response: '76304620E2600'
 - expected_values:
+    Z_TP_FL_743: 33
+  response: '76304620E2684'
+- expected_values:
+    Z_TP_FL_743: 33.25
+  response: '76304620E2685'
+- expected_values:
+    Z_TP_FL_743: 33.5
+  response: '76304620E2686'
+- expected_values:
+    Z_TP_FL_743: 33.75
+  response: '76304620E2687'
+- expected_values:
+    Z_TP_FL_743: 34
+  response: '76304620E2688'
+- expected_values:
     Z_TP_FL_743: 34.25
   response: '76304620E2689'
 - expected_values:
